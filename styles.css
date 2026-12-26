@@ -1,2 +1,61 @@
 
 /* Your CSS Code here. */
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #222;
+    font-family: Arial, sans-serif;
+}
+
+.player {
+    width: 750px;
+    max-width: 95%;
+    position: relative;
+    overflow: hidden;
+    background: black;
+}
+
+.player__video {
+    width: 100%;
+    display: block;
+}
+
+.player__controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    background: rgba(0, 0, 0, 0.8);
+    padding: 10px;
+    gap: 10px;
+}
+
+.progress {
+    width: 100%;
+    height: 10px;
+    background: #777;
+    display: flex;
+    cursor: pointer;
+}
+
+.progress__filled {
+    width: 0;
+    background: #ffc600;
+    flex-basis: 0%;
+}
+
+.player__button {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.player__slider {
+    flex: 1;
+    min-width: 80px;
+    cursor: pointer;
+}
